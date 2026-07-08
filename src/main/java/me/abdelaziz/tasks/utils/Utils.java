@@ -4,6 +4,7 @@ import me.abdelaziz.tasks.utils.command.*;
 import me.abdelaziz.tasks.utils.command.tpa.TPAAcceptCommand;
 import me.abdelaziz.tasks.utils.command.tpa.TPACommand;
 import me.abdelaziz.tasks.utils.command.tpa.TPADenyCommand;
+import me.abdelaziz.tasks.utils.listener.MainListener;
 import me.abdelaziz.tasks.utils.util.config.message.MessageUtil;
 import me.abdelaziz.tasks.utils.util.config.sound.SoundUtil;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -21,6 +22,8 @@ public final class Utils extends JavaPlugin {
 
         SoundUtil.load();
         MessageUtil.load();
+
+        getServer().getPluginManager().registerEvents(new MainListener(), this);
 
         papi = getServer().getPluginManager().isPluginEnabled("PlaceholderAPI");
 
