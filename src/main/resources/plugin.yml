@@ -1,0 +1,66 @@
+version: '1.0.0'
+api-version: '26.2'
+
+name: Utils
+prefix: Utils
+
+load: POSTWORLD
+
+authors: [ Abdelaziz ]
+website: https://abdelazizmohamed.me
+
+description: Utils plugin
+
+main: me.abdelaziz.tasks.utils.Utils
+
+softdepend: [ PlaceholderAPI ]
+
+commands:
+  GameMode:
+    description: Gamemode Command
+    usage: /gamemode <type> [player]
+    permission: utils.gamemode
+    aliases: [ gm ]
+
+  God:
+    description: Toggle invulnerability
+    usage: /god [player]
+    permission: utils.god
+    aliases: [ g ]
+
+  OpenInv:
+    description: Opens inventory of someone else
+    usage: /openinv <player>
+    permission: utils.openinv
+
+  EnderChest:
+    description: Opens EnderChest of you or someone else
+    usage: /enderchest [player]
+    permission: utils.enderchest
+
+  Fix:
+    description: Fixes the current item in your hand
+    usage: /fix
+    permission: utils.fix
+
+  TPA:
+    description: Sends a teleport request to the player.
+    usage: /tpa <player>
+    permission: utils.tpa
+
+  TPAAccept:
+    description: Accept a teleport request
+    usage: /tpaaccept [player]
+    permission: utils.tpa
+    aliases: [ tpyes ]
+
+  TPADeny:
+    description: Deny a teleport request
+    usage: /tpadeny [player]
+    permission: utils.tpa
+    aliases: [ tpno ]
+
+  Trash:
+    description: Opens a menu which lets you throw away items
+    usage: /trash
+    permission: utils.trash

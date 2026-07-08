@@ -1,0 +1,262 @@
+###############################################################
+# +---------------------------------------------------------+ #
+# |                                                         | #
+# |                Utils Task v1.0.0 Sounds                 | #
+# |                      by Abdelaziz                       | #
+# |                                                         | #
+# +---------------------------------------------------------+ #
+###############################################################
+
+# Leave/Remove any message value to disable it.
+
+# You can format sounds as:
+#
+# 1) Sound only:
+#    key: "minecraft:example_sound"
+#
+# 2) Sound + Volume + Pitch:
+#    key:
+#      name: "minecraft:example_sound"
+#      volume: 1.0
+#      pitch: 1.0
+
+commands:
+  gamemode:
+    success:
+      self:
+        name: "minecraft:entity.player.levelup"
+        volume: 0.8
+        pitch: 1.2
+
+      other:
+        name: "minecraft:entity.experience_orb.pickup"
+        volume: 0.8
+        pitch: 1.0
+
+    fail:
+      incomplete-args:
+        name: "minecraft:block.note_block.bass"
+        volume: 0.8
+        pitch: 0.8
+
+      invalid-gamemode:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      invalid-player:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+  god:
+    success:
+      enabled:
+        self:
+          name: "minecraft:item.totem.use"
+          volume: 0.8
+          pitch: 1.0
+
+        other:
+          name: "minecraft:entity.experience_orb.pickup"
+          volume: 0.8
+          pitch: 1.0
+
+      disabled:
+        self:
+          name: "minecraft:block.note_block.bass"
+          volume: 0.8
+          pitch: 0.8
+
+        other:
+          name: "minecraft:block.note_block.bass"
+          volume: 0.8
+          pitch: 0.8
+
+    fail:
+      player-only:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      invalid-player:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+  open-inv:
+    success:
+      name: "minecraft:block.chest.open"
+      volume: 0.8
+      pitch: 1.0
+
+    fail:
+      player-only:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      incomplete-args:
+        name: "minecraft:block.note_block.bass"
+        volume: 0.8
+        pitch: 0.8
+
+      invalid-player:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      invalid-target:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+  enderchest:
+    success:
+      name: "minecraft:block.ender_chest.open"
+      volume: 0.8
+      pitch: 1.0
+
+    fail:
+      player-only:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      invalid-player:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+  fix:
+    success:
+      name: "minecraft:block.anvil.use"
+      volume: 0.8
+      pitch: 1.2
+
+    fail:
+      player-only:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      empty-hand:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      not-damaged:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      not-damageable:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+  tpa:
+    success:
+      sent:
+        name: "minecraft:entity.experience_orb.pickup"
+        volume: 0.8
+        pitch: 1.0
+
+      received:
+        name: "minecraft:block.note_block.chime"
+        volume: 0.8
+        pitch: 1.2
+
+    fail:
+      player-only:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      incomplete-args:
+        name: "minecraft:block.note_block.bass"
+        volume: 0.8
+        pitch: 0.8
+
+      invalid-player:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      invalid-target:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      pending-request:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+  tpaaccept:
+    success:
+      self:
+        name: "minecraft:entity.enderman.teleport"
+        volume: 0.8
+        pitch: 1.0
+
+      other:
+        name: "minecraft:entity.enderman.teleport"
+        volume: 0.8
+        pitch: 1.0
+
+    fail:
+      player-only:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      no-request:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      no-request-from:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      player-offline:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+  tpadeny:
+    success:
+      self:
+        name: "minecraft:block.note_block.bass"
+        volume: 0.8
+        pitch: 0.8
+
+      other:
+        name: "minecraft:block.note_block.bass"
+        volume: 0.8
+        pitch: 0.8
+
+    fail:
+      player-only:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      no-request:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+      no-request-from:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0
+
+  trash:
+    fail:
+      player-only:
+        name: "minecraft:entity.villager.no"
+        volume: 1.0
+        pitch: 1.0

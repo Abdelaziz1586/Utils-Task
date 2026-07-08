@@ -1,0 +1,116 @@
+###############################################################
+# +---------------------------------------------------------+ #
+# |                                                         | #
+# |               Utils Task v1.0.0 Messages                | #
+# |                     by Abdelaziz                        | #
+# |                                                         | #
+# +---------------------------------------------------------+ #
+###############################################################
+
+# Leave/Remove any message value to disable it.
+
+# You can format messages as:
+#
+# 1) Chat only:
+#    key: "Example Chat Message"
+#
+# 2) Chat + Actionbar:
+#    key:
+#      chat: "Example Chat Message"
+#      actionbar: "Example Actionbar"
+#
+# 3) Chat + Actionbar + Title:
+#    key:
+#      chat: "Example Chat Message"
+#      actionbar: "Example Actionbar"
+#      title-screen:
+#        title: "Example Title"
+#        subtitle: "Example Subtitle"
+#        fadeIn: 1   # ticks
+#        stay: 3     # ticks
+#        fadeOut: 1  # ticks
+
+##############################################################
+# |                        Prefix                          | #
+##############################################################
+
+prefix: "<gray>[<yellow>Utils<gray>]"
+
+commands:
+  gamemode:
+    success:
+      self: "%prefix% <green>Successfully set your gamemode to <yellow>%gamemode%"
+      other: "%prefix% <green>Successfully set <yellow>%player%'s <green>gamemode to <yellow>%gamemode%"
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
+      incomplete-args: "%prefix% <red>/gamemode <type> [player]"
+      invalid-gamemode: "%prefix% <red>Invalid gamemode <yellow>%gamemode%<red>. /gamemode <creative|survival|spectator|adventure>"
+      invalid-player: "%prefix% <red>Invalid player <yellow>%player%"
+
+  god:
+    success:
+      enabled:
+        self: "%prefix% <green>God mode <yellow>enabled<green> for you."
+        other: "%prefix% <green>Enabled god mode for <yellow>%player%"
+      disabled:
+        self: "%prefix% <red>God mode <yellow>disabled<red> for you."
+        other: "%prefix% <red>Disabled god mode for <yellow>%player%"
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
+      invalid-player: "%prefix% <red>Invalid player <yellow>%player%"
+
+  open-inv:
+    success: "%prefix% <green>Opened <yellow>%player%'s <green>inventory."
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
+      incomplete-args: "%prefix% <red>/openinv <player>"
+      invalid-player: "%prefix% <red>Invalid player <yellow>%player%"
+      invalid-target: "%prefix% <red>You cannot open your own inventory."
+
+  enderchest:
+    success: "%prefix% <green>Opened <yellow>%player%'s <gradient:#6A00FF:#B026FF>EnderChest</gradient><green>."
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
+      invalid-player: "%prefix% <red>Invalid player <yellow>%player%"
+
+  fix:
+    success: "%prefix% <green>Repaired your <yellow>%item%<green>."
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
+      empty-hand: "%prefix% <red>You must be holding an item to fix."
+      not-damaged: "%prefix% <red><yellow>%item% <red>is already at full durability."
+      not-damageable: "%prefix% <red><yellow>%item% <red>cannot be repaired."
+
+  tpa:
+    success:
+      sent: "%prefix% <green>Sent a teleport request to <yellow>%player%<green>."
+      received: "%prefix% <yellow>%player% <green>wants to teleport to you. <yellow>/tpaaccept <green>or <yellow>/tpadeny"
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
+      incomplete-args: "%prefix% <red>/tpa <player>"
+      invalid-player: "%prefix% <red>Invalid player <yellow>%player%"
+      invalid-target: "%prefix% <red>You cannot send a request to yourself."
+      pending-request: "%prefix% <red><yellow>%player% <red>already has a pending request."
+
+  tpaaccept:
+    success:
+      self: "%prefix% <green>Accepted the request from <yellow>%player%<green>."
+      other: "%prefix% <yellow>%player% <green>accepted your teleport request."
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
+      no-request: "%prefix% <red>You have no pending teleport requests."
+      no-request-from: "%prefix% <red>You have no pending request from <yellow>%player%"
+      player-offline: "%prefix% <red>That player is no longer online."
+
+  tpadeny:
+    success:
+      self: "%prefix% <green>Denied the request from <yellow>%player%<green>."
+      other: "%prefix% <yellow>%player% <red>denied your teleport request."
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
+      no-request: "%prefix% <red>You have no pending teleport requests."
+      no-request-from: "%prefix% <red>You have no pending request from <yellow>%player%"
+
+  trash:
+    fail:
+      player-only: "%prefix% <red>Only player can execute this command!"
